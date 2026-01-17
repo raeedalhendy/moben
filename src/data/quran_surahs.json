@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name_ar": "الفاتحة", "name_en": "Al-Fatihah", "ayahs": 7, "pages_est": 1, "start_page": 1 },
+  { "id": 2, "name_ar": "البقرة", "name_en": "Al-Baqarah", "ayahs": 286, "pages_est": 48, "start_page": 2 }
+]
